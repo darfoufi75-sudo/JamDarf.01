@@ -1,0 +1,47 @@
+JamDarf.01 - LOGICIEL DE CRÉATION GRAPHIQUE GRATUIT
+====================================================
+
+Lancer
+------
+- Double-cliquez sur l'icône « JamDarf.01 » du Bureau (étoile or sur fond bordeaux),
+  ou sur « Lancer JamDarf.01.cmd » dans ce dossier.
+- Il s'ouvre dans sa propre fenêtre. Rien à installer et rien à payer.
+
+Créer
+-----
+1. Choisissez un format : miniature YouTube, Instagram, story, logo, carte de visite,
+   affiche A4, flyer, bannière… ou une taille personnalisée.
+2. À gauche :
+   - Modèles : des designs prêts à modifier.
+   - Texte : titres, texte avec contour, surligné, néon, rétro… et vos propres polices.
+   - Éléments : formes et émojis.
+   - Images : vos photos (bouton, glisser-déposer ou Ctrl+V).
+   - Photos web : des photos gratuites trouvées sur Internet (Wikimedia Commons).
+   - Fond : couleurs, dégradés, image de fond.
+   - Calques : l'ordre des éléments, le verrouillage.
+3. À droite, les réglages de l'élément sélectionné : couleurs, police, ombre,
+   filtres photo, transparence, rotation, alignement…
+4. En bas : les pages (ajouter, dupliquer, déplacer).
+5. « Exporter » : PNG, JPG ou PDF, en taille normale ou en 2×, avec fond transparent si besoin.
+
+Raccourcis
+----------
+Double-clic sur un texte = l'écrire · Ctrl+Z annuler · Ctrl+Y rétablir · Ctrl+D dupliquer
+Suppr effacer · Ctrl+C / Ctrl+V copier-coller · flèches = déplacer (Maj = plus vite)
+Ctrl + molette = zoom · Maj en tournant = pas de 15° · Alt en déplaçant = sans aimantation
+
+Inclus gratuitement (fonctions payantes chez d'autres)
+------------------------------------------------------
+Fond transparent · Redimensionnement automatique du design dans un autre format ·
+Import de vos polices · Export en très haute qualité · Pages illimitées
+
+Sauvegarde
+----------
+- Chaque design est enregistré automatiquement sur ce PC (liste « Mes designs » à l'accueil).
+- « Enregistrer » crée un fichier .jamdarf.json : copiez-le pour le garder ou l'ouvrir
+  sur un autre PC (bouton « Ouvrir »).
+
+Sur téléphone
+-------------
+L'interface s'adapte aux petits écrans. Pour l'avoir sur un téléphone, il faut
+le mettre en ligne (par exemple sur GitHub Pages) : c'est une étape à part.
